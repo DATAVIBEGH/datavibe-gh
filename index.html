@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DATAVIBE GH | Buy Data</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  color: #102044;
+}
+
+header {
+  background: #061536;
+  color: white;
+  padding: 22px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #22aaff;
+}
+
+.logo span {
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(135deg,#061536,#0754bd);
+  color: white;
+  padding: 75px 7%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #13a5ff;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+section {
+  padding: 45px 7%;
+  text-align: center;
+}
+
+section h2 {
+  margin-bottom: 25px;
+  font-size: 27px;
+}
+
+.networks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 18px;
+}
+
+.network {
+  background: white;
+  padding: 28px 15px;
+  border-radius: 13px;
+  box-shadow: 0 4px 15px #00000010;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: .2s;
+}
+
+.network:hover,
+.network.selected {
+  border-color: #159cff;
+  transform: translateY(-3px);
+}
+
+.network h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.network p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.mtn { color: #e6b800; }
+.telecel { color: #ed2638; }
+.at { color: #1261b5; }
+
+.info {
+  background: white;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 650px;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.info p {
+  line-height: 1.8;
+  color: #52617a;
+}
+
+footer {
+  background: #061536;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">DATA<span>VIBE GH</span></div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#networks">Buy Data</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Stay Connected With DATAVIBE GH</h1>
+
+  <p>
+    Affordable data bundles.<br>
+    Simple, convenient and reliable connectivity.
+  </p>
+
+  <button class="btn"
+  onclick="document.getElementById('networks').scrollIntoView({behavior:'smooth'})">
+    Buy Data Now
+  </button>
+</div>
+
+<section id="networks">
+
+  <h2>Choose Your Network</h2>
+
+  <div class="networks">
+
+    <div class="network" onclick="selectNetwork(this,'MTN')">
+      <h3 class="mtn">MTN</h3>
+      <p>MTN Data Bundles</p>
+    </div>
+
+    <div class="network" onclick="selectNetwork(this,'Telecel')">
+      <h3 class="telecel">TELECEL</h3>
+      <p>Telecel Data Bundles</p>
+    </div>
+
+    <div class="network" onclick="selectNetwork(this,'AT')">
+      <h3 class="at">AT</h3>
+      <p>AT Data Bundles</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+  <div class="info">
+    <h2>Why Choose DATAVIBE GH?</h2>
+
+    <p>
+      ✓ Affordable data packages<br>
+      ✓ Convenient ordering<br>
+      ✓ Secure payment process<br>
+      ✓ Order tracking<br>
+      ✓ Customer support
+    </p>
+  </div>
+</section>
+
+<footer>
+  <h3>DATAVIBE GH</h3>
+  <br>
+  Connecting You. Empowering Your World.
+  <br><br>
+  © 2026 DATAVIBE GH. All Rights Reserved.
+</footer>
+
+<script>
+function selectNetwork(element,network) {
+  document.querySelectorAll('.network').forEach(item => {
+    item.classList.remove('selected');
+  });
+
+  element.classList.add('selected');
+
+  alert(network + ' selected! Bundle purchasing will be added in the next development stage.');
+}
+</script>
+
+</body>
+</html>
